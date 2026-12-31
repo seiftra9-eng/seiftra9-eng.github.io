@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO: replace [YOUR NAME] in the next lines -->
+  <title>[YOUR NAME] | Excel Specialist &amp; Business Reporting Analyst, Egypt</title>
+  <meta name="description" content="Excel dashboards, reporting automation, data cleaning and business performance tracking for small and medium-sized businesses.">
+  <meta name="author" content="[YOUR NAME]">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="[YOUR NAME] | Excel Specialist &amp; Business Reporting Analyst">
+  <meta property="og:description" content="Excel dashboards, reporting automation and data analysis for businesses.">
+  <meta name="theme-color" content="#12233f">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3z" fill="currentColor" opacity=".25"/><path d="M13 13h8v8h-8z" fill="currentColor"/></svg><span data-bind="profile.name">Portfolio</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#resume">Resume</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript><p class="wrap">Please enable JavaScript to view this portfolio.</p></noscript>
+
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="who">
+            <img id="photo" src="assets/images/profile-placeholder.svg" alt="Profile photo placeholder" width="72" height="72">
+            <p><strong data-bind="profile.name">[YOUR NAME]</strong><span data-bind="contact.location">Egypt</span></p>
+          </div>
+          <h1 data-bind="profile.title">Excel Specialist &amp; Business Reporting Analyst</h1>
+          <p class="lead" data-bind="profile.intro"></p>
+          <p class="actions">
+            <a class="btn primary" href="#projects">View My Projects</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </p>
+          <ul class="socials" id="socials"></ul>
+        </div>
+
+        <figure class="book">
+          <div class="book-bar">
+            <span>monthly-sales.xlsx</span>
+            <div class="switch" role="group" aria-label="Compare raw data with the finished report">
+              <button type="button" data-view="raw" aria-pressed="false">Raw data</button>
+              <button type="button" data-view="report" aria-pressed="true">Report</button>
+            </div>
+          </div>
+          <div id="demo" class="book-body" aria-live="polite"></div>
+          <figcaption>Invented sample data. Switch views to see what cleaning and reporting change.</figcaption>
+        </figure>
+      </div>
+      <ul class="wrap keywords" id="keywords"></ul>
+    </section>
+
+    <section id="about">
+      <div class="wrap split">
+        <div>
+          <h2>About me</h2>
+          <div id="about-text" class="prose"></div>
+        </div>
+        <ul id="about-points" class="points"></ul>
+      </div>
+    </section>
+
+    <section id="projects" class="tinted">
+      <div class="wrap">
+        <h2>Featured projects</h2>
+        <p class="sub">Each one starts with a business problem. Open a project to see the solution, formulas and sample data.</p>
+        <div id="filters" class="tabs" role="group" aria-label="Filter projects by category"></div>
+        <p id="count" class="count" role="status"></p>
+        <div id="gallery" class="gallery"></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Professional experience</h2>
+        <ol id="timeline" class="timeline"></ol>
+      </div>
+    </section>
+
+    <section id="skills" class="tinted">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div id="skill-groups" class="skills"></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>Services</h2>
+        <p class="sub">Freelance Excel work for business owners, administrative departments and reporting teams.</p>
+        <ul id="service-list" class="services"></ul>
+        <p class="actions"><a class="btn primary" href="#contact">Discuss your spreadsheet</a></p>
+      </div>
+    </section>
+
+    <section id="resume" class="tinted">
+      <div class="wrap">
+        <div class="head-row">
+          <h2>Resume</h2>
+          <a id="cv" class="btn primary" href="#resume">Download CV</a>
+        </div>
+        <p id="cv-note" class="note" role="status"></p>
+        <div id="resume-body" class="resume"></div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <div class="wrap">
+        <h2>Testimonials</h2>
+        <div id="quotes"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="dark">
+      <div class="wrap split">
+        <div>
+          <h2>Contact me</h2>
+          <p>Tell me what you track today and what you need to see. A short description is enough to start.</p>
+          <p id="availability" class="avail"></p>
+          <dl id="contact-list" class="contact-list"></dl>
+        </div>
+        <form id="form" novalidate>
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name">
+          <p class="err" id="e-name"></p>
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+          <p class="err" id="e-email"></p>
+          <label for="f-subject">Subject</label>
+          <input id="f-subject" name="subject" required aria-describedby="e-subject">
+          <p class="err" id="e-subject"></p>
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" rows="5" required aria-describedby="e-message"></textarea>
+          <p class="err" id="e-message"></p>
+          <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn light" type="submit">Send message</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dark"><div class="wrap"><span data-bind="profile.name"></span><a href="#home">Back to top</a></div></footer>
+
+  <dialog id="modal" aria-labelledby="m-title"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
